@@ -1,4 +1,5 @@
 ﻿using ChatCore.Interfaces;
+using StreamPartyCommand.Configuration;
 using StreamPartyCommand.Interfaces;
 using StreamPartyCommand.Models;
 using StreamPartyCommand.Staics;
@@ -31,6 +32,9 @@ namespace StreamPartyCommand.CommandControllers
         #region // パブリックメソッド
         public void Execute(IChatService service, IChatMessage message)
         {
+            if (PluginConfig.Instance.IsBombEnable != true) {
+                return;
+            }
             DummyBomb.Senders.Enqueue(message.Sender.DisplayName);
         }
         #endregion
