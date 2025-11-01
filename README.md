@@ -1,4 +1,4 @@
-# dify-example
+# spoon
 ボムとかがどっかーんってするやつ  
 ver.1.1.0以降であれば、[TwitchFX](https://github.com/rakso20000/TwitchFX)と共存できます。
 
